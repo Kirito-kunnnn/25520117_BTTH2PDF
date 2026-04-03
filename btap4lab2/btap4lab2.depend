@@ -1,0 +1,11 @@
+# depslib dependency file v1.0
+1775232786 source:c:\msys64\mingw64\btap4lab2\main.cpp
+	"GioPhutGiay.h"
+	<iostream>
+
+1775233897 c:\msys64\mingw64\btap4lab2\include\giophutgiay.h
+
+1775233456 source:c:\msys64\mingw64\btap4lab2\src\giophutgiay.cpp
+	"GioPhutGiay.h"
+	<iostream>
+

@@ -1,0 +1,11 @@
+# depslib dependency file v1.0
+1775230099 source:c:\msys64\mingw64\btap1lab2\main.cpp
+	<iostream>
+	"NgayThangNam.h"
+
+1775230099 c:\msys64\mingw64\btap1lab2\include\ngaythangnam.h
+
+1775230099 source:c:\msys64\mingw64\btap1lab2\src\ngaythangnam.cpp
+	"NgayThangNam.h"
+	<iostream>
+

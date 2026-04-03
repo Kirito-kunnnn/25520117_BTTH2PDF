@@ -1,0 +1,11 @@
+# depslib dependency file v1.0
+1775223235 source:c:\msys64\mingw64\btap3lab2\main.cpp
+	<iostream>
+	"Sophuc.h"
+
+1775223236 c:\msys64\mingw64\btap3lab2\include\sophuc.h
+
+1775223235 source:c:\msys64\mingw64\btap3lab2\src\sophuc.cpp
+	"Sophuc.h"
+	<iostream>
+
